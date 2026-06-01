@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Skye Sands • Why Super is Underperforming</title>
+<title>Skye Sands • Fee & Performance Verification</title>
 <style>
 :root {
   --primary: #0f172a; --accent: #3b82f6; --success: #10b981; --danger: #ef4444;
@@ -14,14 +14,6 @@ body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 .container { max-width: 1200px; margin: 0 auto; }
 h1 { font-size: 1.875rem; font-weight: 700; color: var(--primary); margin: 0 0 8px 0; }
 .subtitle { color: var(--muted); font-size: 0.95rem; margin-bottom: 32px; }
-.metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 32px; }
-.metric-card { background: var(--card); border-radius: 16px; padding: 24px;
-  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); border: 1px solid var(--border); }
-.metric-label { font-size: 0.875rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
-.metric-value { font-size: 2rem; font-weight: 700; line-height: 1; margin-bottom: 4px; }
-.metric-change { font-size: 0.95rem; font-weight: 600; }
-.metric-change.positive { color: var(--success); }
-.metric-change.negative { color: var(--danger); }
 .card { background: var(--card); border-radius: 16px; padding: 28px; margin-bottom: 24px;
   box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); border: 1px solid var(--border); }
 .card h2 { font-size: 1.25rem; font-weight: 600; margin: 0 0 20px 0; color: var(--primary); }
@@ -34,123 +26,94 @@ tr:hover td { background: #f8fafc; }
 .negative { color: var(--danger); font-weight: 600; }
 .highlight-box { background: #fefce8; border: 1px solid #fde047; border-radius: 12px; padding: 22px; }
 .highlight-box h3 { margin: 0 0 14px 0; font-size: 1rem; color: #854d0e; }
-.reason-list { margin: 0; padding-left: 4px; }
-.reason-list li { margin-bottom: 12px; padding-left: 8px; }
-.insights-list { margin: 0; padding-left: 20px; }
-.insights-list li { margin-bottom: 9px; }
-.footer { text-align: center; color: #94a3b8; font-size: 0.75rem; margin-top: 40px; }
-.comparison-note { font-size: 0.85rem; color: #64748b; background: #f1f5f9; padding: 12px 16px; border-radius: 8px; margin-top: 16px; }
 .warning-box { background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 22px; }
 .warning-box h3 { margin: 0 0 14px 0; font-size: 1rem; color: #991b1b; }
+.footer { text-align: center; color: #94a3b8; font-size: 0.75rem; margin-top: 40px; }
 </style>
 </head>
 <body>
 <div class="container">
-  <h1>Skye Sands • Why Super is Underperforming</h1>
-  <div class="subtitle">Deep Analysis: 01 July 2025 – 01 June 2026</div>
+  <h1>Skye Sands • Fee & Performance Verification</h1>
+  <div class="subtitle">HUB24 Platform Analysis • 01/07/2025 – 01/06/2026</div>
 
-  <!-- Summary -->
-  <div class="metrics-grid">
-    <div class="metric-card">
-      <div class="metric-label">Skye Sands Super</div>
-      <div class="metric-value">$205,614</div>
-      <div class="metric-change positive">+$6,583 capital appreciation</div>
-      <div class="metric-subtext">11 months • +3.2% growth</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-label">Top High Growth Peers</div>
-      <div class="metric-value">10.5–12.7%</div>
-      <div class="metric-change positive">Full year 2025 returns</div>
-      <div class="metric-subtext">Hostplus, ART, HESTA, Brighter Super</div>
+  <!-- Platform Discovery -->
+  <div class="card">
+    <h2>Platform & Structure</h2>
+    <div class="warning-box">
+      <h3>Critical Finding</h3>
+      <p><strong>Both accounts are on the HUB24 platform</strong>, not direct industry super funds:</p>
+      <ul>
+        <li>Super Account (24324788): <strong>HUB24 Super Fund</strong></li>
+        <li>Individual Account (24324816): <strong>HUB24 Invest</strong></li>
+      </ul>
+      <p>This is an <strong>adviser platform</strong> (Sternlight Financial / Ross Pocock), not a direct-to-consumer fund like Hostplus, HESTA, or Australian Retirement Trust.</p>
     </div>
   </div>
 
-  <!-- Performance Comparison -->
+  <!-- Fee Verification -->
   <div class="card">
-    <h2>Performance Comparison</h2>
+    <h2>Fee Verification (Super Account 24324788)</h2>
     <table>
       <tr>
-        <th>Fund / Option</th>
-        <th style="text-align:right">Growth %</th>
-        <th style="text-align:right">1-Year Return</th>
-        <th style="text-align:center">Growth Assets</th>
+        <th>Fee Type</th>
+        <th style="text-align:right">Actual Deducted (11 months)</th>
+        <th style="text-align:right">Annualised</th>
+        <th>Disclosed in Application</th>
       </tr>
       <tr>
-        <td><strong>Skye Sands Super</strong></td>
-        <td style="text-align:right"><strong>+3.2%</strong></td>
-        <td style="text-align:right">—</td>
-        <td style="text-align:center">77%</td>
+        <td><strong>Adviser Fee</strong></td>
+        <td style="text-align:right" class="negative"><strong>$4,282.29</strong></td>
+        <td style="text-align:right" class="negative"><strong>~2.1%</strong></td>
+        <td>0.88% p.a. ongoing + $3,300 one-off</td>
       </tr>
       <tr>
-        <td><strong>Hostplus High Growth</strong></td>
-        <td style="text-align:right" class="positive"><strong>+12.7%</strong></td>
-        <td style="text-align:right" class="positive"><strong>12.68%</strong></td>
-        <td style="text-align:center">95–100%</td>
+        <td>Portfolio Service Fees</td>
+        <td style="text-align:right">$526.85</td>
+        <td style="text-align:right">~0.26%</td>
+        <td>HUB24 platform fees</td>
       </tr>
       <tr>
-        <td><strong>Australian Retirement Trust High Growth</strong></td>
-        <td style="text-align:right" class="positive"><strong>+11.9%</strong></td>
-        <td style="text-align:right" class="positive"><strong>11.9%</strong></td>
-        <td style="text-align:center">~85%</td>
+        <td>Investment Management Fee</td>
+        <td style="text-align:right">$170.27</td>
+        <td style="text-align:right">~0.08%</td>
+        <td>Underlying fund MERs</td>
       </tr>
-      <tr>
-        <td><strong>HESTA High Growth</strong></td>
-        <td style="text-align:right" class="positive"><strong>+10.8%</strong></td>
-        <td style="text-align:right" class="positive"><strong>~10.8%</strong></td>
-        <td style="text-align:center">85–90%</td>
-      </tr>
-      <tr>
-        <td><strong>Brighter Super High Growth</strong></td>
-        <td style="text-align:right" class="positive"><strong>+10.5%</strong></td>
-        <td style="text-align:right" class="positive"><strong>~10.5%</strong></td>
-        <td style="text-align:center">~85%</td>
+      <tr style="background:#f8fafc; font-weight:600;">
+        <td><strong>Total Expenses</strong></td>
+        <td style="text-align:right" class="negative"><strong>$5,222.08</strong></td>
+        <td style="text-align:right" class="negative"><strong>~2.6%</strong></td>
+        <td>—</td>
       </tr>
     </table>
+    <div class="highlight-box" style="margin-top:20px;">
+      <h3>Fee Analysis</h3>
+      <ul>
+        <li><strong>Adviser fees are significantly higher than disclosed</strong> — $4,282 actual vs ~$1,980 expected from 0.88% p.a.</li>
+        <li><strong>Total cost drag ~2.6%</strong> is very high compared to direct High Growth options (typically 0.6–1.0% all-in).</li>
+        <li>The $3,300 one-off advice fee + ongoing 0.88% explains most of the performance gap vs Hostplus/ART/HESTA.</li>
+      </ul>
+    </div>
   </div>
 
-  <!-- Why Underperforming -->
+  <!-- Performance vs Promise -->
   <div class="card">
-    <h2>Why Skye Sands Super is Underperforming</h2>
-    
+    <h2>Performance vs Promised Returns</h2>
     <div class="warning-box">
-      <h3>Primary Causes (Ranked by Impact)</h3>
-      <ol class="reason-list">
-        <li><strong>Platform / Structure (Biggest Factor)</strong><br>
-        This is an <strong>adviser platform</strong> account (Sternlight Financial), not a retail industry super fund. 
-        Adviser platforms typically have higher fees, embedded commissions, and access to different (often more expensive) investment options compared to direct-to-consumer industry funds like Hostplus, ART, and HESTA.</li>
-        
-        <li><strong>High Expenses Relative to Returns</strong><br>
-        Total expenses of <strong>$5,222</strong> on a $202k account over 11 months is very high (~2.6% annualised). 
-        This significantly eroded returns. Top industry funds usually have much lower MERs (0.5–0.9%).</li>
-        
-        <li><strong>Contribution Timing</strong><br>
-        $202,000 was deposited in October 2025. The account has only had ~8 months of market exposure, 
-        not a full 12-month period. This makes direct comparison to full-year returns misleading but still relevant.</li>
-        
-        <li><strong>Managed Portfolios Performance Unknown</strong><br>
-        77% is allocated to "Managed Portfolios" — we do not know the underlying holdings, 
-        asset allocation, or whether these are truly high-growth strategies. They may be more balanced or have underperformed the broader market in 2025.</li>
-        
-        <li><strong>Lower Equity Exposure</strong><br>
-        Only 77% growth assets vs 85–100% in true High Growth options from Hostplus, ART, and HESTA. 
-        This more conservative tilt reduces upside in strong equity markets.</li>
+      <h3>Reality Check</h3>
+      <p><strong>Skye Sands Super delivered +3.2%</strong> capital appreciation over 11 months.</p>
+      <p><strong>High Growth peers delivered 10.5–12.7%</strong> in calendar 2025.</p>
+      <p>The gap of ~7–9% is largely explained by:</p>
+      <ol>
+        <li>High adviser + platform fees (~2.6% p.a.)</li>
+        <li>Lower growth asset allocation (77% vs 85–100%)</li>
+        <li>Shorter investment period (money arrived Oct 2025)</li>
+        <li>Platform wrapper (HUB24) vs direct industry fund</li>
       </ol>
     </div>
   </div>
 
-  <!-- Key Insights -->
-  <div class="card">
-    <h2>Key Insights</h2>
-    <ul class="insights-list">
-      <li>The account is likely paying **platform + adviser fees** on top of investment management fees — a double layer that pure industry funds avoid.</li>
-      <li>Brighter Super (the source of the contribution) has a High Growth option that significantly outperformed what Skye Sands received — suggesting the platform wrapper is the main drag.</li>
-      <li>The combination of high expenses ($5,222) and only 77% growth assets explains most of the ~7–9% performance gap versus top High Growth funds.</li>
-      <li>This is a classic example of an advised platform account underperforming direct industry fund options due to fees and structure, not necessarily poor investment selection.</li>
-    </ul>
-  </div>
-
   <div class="footer">
-    Analysis based on Portfolio Snapshot Report + industry super fund performance data (2025–2026) • Generated by Harlow
+    Analysis based on HUB24 Application Forms + Portfolio Snapshot Reports • Generated by Harlow
   </div>
 </div>
 </body>
